@@ -25,16 +25,6 @@
 
 
 
-## 录制效果
-
-#### 1. gif 录制效果
-
-![](assets/f39f8bfd3bef8f1aaf07db7cff33fb36d0ce930e.gif)
-
-
-
-#### 2. mp4录制效果
-
 
 
 ## 使用方法
