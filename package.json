@@ -1,0 +1,43 @@
+{
+  "name": "screen-recorder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "屏幕录制插件：标签页录制 / 选定区域录制，支持 GIF 与 MP4 保存",
+  "scripts": {
+    "dev": "plasmo dev",
+    "build": "plasmo build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "gifenc": "^1.0.3",
+    "mp4-muxer": "^5.2.2",
+    "plasmo": "^0.90.5",
+    "plasmo-screen-recorder": "file:",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.9.2"
+  },
+  "manifest": {
+    "name": "录屏助手",
+    "description": "录制标签页或自选屏幕区域，导出 GIF / MP4",
+    "permissions": [
+      "desktopCapture",
+      "tabCapture",
+      "downloads",
+      "storage",
+      "tabs",
+      "activeTab",
+      "offscreen"
+    ],
+    "host_permissions": [
+      "<all_urls>"
+    ],
+    "minimum_chrome_version": "126"
+  }
+}
